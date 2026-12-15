@@ -66,24 +66,23 @@ No requirements.
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | n/a |
 
 ## Resources
 
-| Name | Type |
-|------|------|
+No resources.
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_metric_alarms"></a> [metric\_alarms](#input\_metric\_alarms) | Schema list containing the fields noted in the Variable Defintions sections | `list(any)` | `[]` | no |
 
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_metric_alarms"></a> [metric\_alarms](#output\_metric\_alarms) | Maps of name => metric\_alarm objects |
 
 <!-- END TFDOCS -->
